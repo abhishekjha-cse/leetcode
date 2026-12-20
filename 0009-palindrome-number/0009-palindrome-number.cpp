@@ -1,19 +1,14 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        if(x<0){
-            return false;
+        string s = to_string(x);
+        int left = 0 ; int right = s.size()-1;
+        while(left<right){
+        if(s[left]==s[right]){
+            left++; right--;
         }
-        int org =x ;
-        long long rev=0;
-        while(x>0){
-           int lastdig = x%10;
-           rev = rev*10+ lastdig;
-           x=x/10;
+        else{return false;}
         }
-        if(rev==org){
-            return true;
-        }
-        return false;
+        return true;
     }
 };
