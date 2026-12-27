@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/abhishekjha-cse/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2678-number-of-senior-citizens](https://github.com/abhishekjha-cse/leetcode/tree/master/2678-number-of-senior-citizens) |
 | [3110-score-of-a-string](https://github.com/abhishekjha-cse/leetcode/tree/master/3110-score-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/abhishekjha-cse/leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/abhishekjha-cse/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/abhishekjha-cse/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0268-missing-number) |
+| [3894-traffic-signal-color](https://github.com/abhishekjha-cse/leetcode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/abhishekjha-cse/leetcode/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhishekjha-cse/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/abhishekjha-cse/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/abhishekjha-cse/leetcode/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
