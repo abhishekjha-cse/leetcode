@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/abhishekjha-cse/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [1143-longest-common-subsequence](https://github.com/abhishekjha-cse/leetcode/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/abhishekjha-cse/leetcode/tree/master/1768-merge-strings-alternately) |
+| [1903-largest-odd-number-in-string](https://github.com/abhishekjha-cse/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2678-number-of-senior-citizens](https://github.com/abhishekjha-cse/leetcode/tree/master/2678-number-of-senior-citizens) |
 | [3110-score-of-a-string](https://github.com/abhishekjha-cse/leetcode/tree/master/3110-score-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/abhishekjha-cse/leetcode/tree/master/3894-traffic-signal-color) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/abhishekjha-cse/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0507-perfect-number) |
+| [1903-largest-odd-number-in-string](https://github.com/abhishekjha-cse/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [3894-traffic-signal-color](https://github.com/abhishekjha-cse/leetcode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/abhishekjha-cse/leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1903-largest-odd-number-in-string](https://github.com/abhishekjha-cse/leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Prefix Sum
 |  |
 | ------- |
