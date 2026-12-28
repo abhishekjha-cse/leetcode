@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/abhishekjha-cse/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/abhishekjha-cse/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0392-is-subsequence](https://github.com/abhishekjha-cse/leetcode/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/abhishekjha-cse/leetcode/tree/master/1143-longest-common-subsequence) |
 ## Math
 |  |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/abhishekjha-cse/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/abhishekjha-cse/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [3894-traffic-signal-color](https://github.com/abhishekjha-cse/leetcode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
@@ -213,4 +215,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/abhishekjha-cse/leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
