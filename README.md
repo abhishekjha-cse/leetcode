@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/abhishekjha-cse/leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [2235-add-two-integers](https://github.com/abhishekjha-cse/leetcode/tree/master/2235-add-two-integers) |
 | [3894-traffic-signal-color](https://github.com/abhishekjha-cse/leetcode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
