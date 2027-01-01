@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/abhishekjha-cse/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/abhishekjha-cse/leetcode/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/abhishekjha-cse/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/abhishekjha-cse/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abhishekjha-cse/leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/abhishekjha-cse/leetcode/tree/master/0217-contains-duplicate) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/abhishekjha-cse/leetcode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/abhishekjha-cse/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/abhishekjha-cse/leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0152-maximum-product-subarray](https://github.com/abhishekjha-cse/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/abhishekjha-cse/leetcode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/abhishekjha-cse/leetcode/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/abhishekjha-cse/leetcode/tree/master/1143-longest-common-subsequence) |
